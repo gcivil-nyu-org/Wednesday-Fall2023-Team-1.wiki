@@ -23,32 +23,30 @@ Furthermore, administrators can review report requests by users on chat/groupcha
 # Epics
 ### Account Registration and Management - User 
 Users can register on our website by signing in via Spotify API and connecting their profile to Spotify. They can log in to our website with the same Spotify accounts they created an account with. They can also edit their profile and add extra details.
-- As a user, I want to be able to sign up to the website using my Spotify account.
-- As a user, I want to be able to log into my account using my username and password.
-- As a user, I want to be able to create, edit, and update my account profile.
-
+- As a user, I want to sign up or log in to the website using my Spotify account.
+- As a user, I want to create, edit, and update my account profile.
 
 ### View Dashboard - User
 User can view their detailed dashboard of their current vibe. Whenever the user logs into the website dashboard be first page visible. The dashboard would include a layout enabling users to travel from different features of the platform.
-- As a User, I want to view my dashboard as soon as I log in.
-- As a user, on my dashboard I want to get real-time updates on my vibe.
-- As a User, I want to see recommendations of songs based on my vibe.
-- As a User, I want to be able to locate the factors affecting my vibe on my dashboard. For example, listening history and top listening.
-- As a User, I want easy to travel to other pages of the website from the dashboard.
-- As a User, I want to view a list of chat rooms I have joined on my dashboard.
-- As a User, I want to view the upcoming events near me.
+- As a user, I want to view my dashboard as soon as I log in. (unsure
+- As a user, I want to get real-time updates on my vibe on my dashboard.
+- As a user, I want to see how my vibe changed over time.
+- As a user, I want to locate factors affecting my vibe on my dashboard, such as my listening history and top tracks.
+- As a user, I want to see recommendations of songs based on my vibe.
+_ As a user, I want easy to travel to other pages of the website from the dashboard. (unsure
+_ As a user, I want to view a list of chat rooms I have joined on my dashboard. (unsure
+- As a user, I want to view upcoming music events related to my vibe near me.
 
 ### Chatrooms - User
 Users can easily join and leave any chatroom on the website. Users can report if anyone is not following the community guidelines to the admin.
-- As a User, I want to easily join or leave any chat room.
-- As a User, I want a functionality to search for a particular chatroom.
-- As a User, I want a way to report someone who is not following community guidelines or rules.
-- As a User, I would love to listen to songs together with everyone in the chatroom.
+- As a user, I want to easily join or leave any chat room.
+- As a user, I want to be able to search for a particular chatroom.
+- As a user, I want a way to report someone who is not following community guidelines or rules.
+- As a user, I would love to listen to songs together with everyone in the chatroom.
 
 ### Match with other user - User
-Users can paired with another user on the platform. Each user signed up using their Spotify account and can search and send friend requests to other users using their Spotify username. Users can easily remove someone from their paired user list. Users can view the profile and vibe of other users 
-- As A User, I want the ability to easily get paired with new users
-- As a User, want to view the profile of the user I am paired with.
-- As a User I want functionality to search for a particular user on the platform.
-- As a User, I want to get recommendations from new users based on my vibe and location.
-- As a User, I want to easily remove someone from my paired user list.
+Users can pair with users on the platform. Each user signed up using their Spotify account and can search and send friend requests to other users using their Spotify username. Users can easily remove someone from their paired user list. Users can view the profile and vibe of other users.
+- As a user, I want to be able to match with other users based on my vibe and location.
+- As a user, I want to view the profile of the user I am paired with.
+- As a user, I want to be able to search for a particular user on the platform.
+- As a user, I want to easily remove someone from my paired user list.
