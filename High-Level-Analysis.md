@@ -33,8 +33,9 @@ User can view their detailed dashboard of their current vibe. Whenever the user 
 - As a user, I want to see how my vibe changed over time.
 - As a user, I want to locate factors affecting my vibe on my dashboard, such as my listening history and top tracks.
 - As a user, I want to see recommendations of songs based on my vibe.
-_ As a user, I want easy to travel to other pages of the website from the dashboard. (unsure
-_ As a user, I want to view a list of chat rooms I have joined on my dashboard. (unsure
+- As a user, I want easy to travel to other pages of the website from the dashboard. (unsure
+- As a user, I want to view a list of chat rooms I have joined on my dashboard. (unsure
+- As a user, I want to see the current trending vibes or tracks.
 - As a user, I want to view upcoming music events related to my vibe near me.
 
 ### Chatrooms - User
@@ -47,6 +48,7 @@ Users can easily join and leave any chatroom on the website. Users can report if
 ### Match with other user - User
 Users can pair with users on the platform. Each user signed up using their Spotify account and can search and send friend requests to other users using their Spotify username. Users can easily remove someone from their paired user list. Users can view the profile and vibe of other users.
 - As a user, I want to be able to match with other users based on my vibe and location.
-- As a user, I want to view the profile of the user I am paired with.
 - As a user, I want to be able to search for a particular user on the platform.
+- As a user, I want to view the profile of the user I am paired with.
+- As a user, I want to be able to private message other users.
 - As a user, I want to easily remove someone from my paired user list.
