@@ -26,11 +26,12 @@ Users can register on our website by signing in via Spotify API and connecting t
 - As a user, I want to be able to sign up to the website using my Spotify account.
 - As a user, I want to be able to log into my account using my username and password.
 - As a user, I want to be able to create, edit, and update my account profile.
-- As a user, I want to get real-time updates on my vibe.
+
 
 ### View Dashboard - User
 User can view their detailed dashboard of their current vibe. Whenever the user logs into the website dashboard be first page visible. The dashboard would include a layout enabling users to travel from different features of the platform.
 - As a User, I want to view my dashboard as soon as I log in.
+- As a user, on my dashboard I want to get real-time updates on my vibe.
 - As a User, I want to see recommendations of songs based on my vibe.
 - As a User, I want to be able to locate the factors affecting my vibe on my dashboard. For example, listening history and top listening.
 - As a User, I want easy to travel to other pages of the website from the dashboard.
