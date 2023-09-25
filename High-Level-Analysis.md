@@ -28,13 +28,10 @@ Users can register on our website by signing in via Spotify API and connecting t
 
 ### View Dashboard - User
 User can view their detailed dashboard of their current vibe. Whenever the user logs into the website dashboard be first page visible. The dashboard would include a layout enabling users to travel from different features of the platform.
-- As a user, I want to view my dashboard as soon as I log in. (unsure
 - As a user, I want to get real-time updates on my vibe on my dashboard.
 - As a user, I want to see how my vibe changed over time.
 - As a user, I want to locate factors affecting my vibe on my dashboard, such as my listening history and top tracks.
 - As a user, I want to see recommendations of songs based on my vibe.
-- As a user, I want easy to travel to other pages of the website from the dashboard. (unsure
-- As a user, I want to view a list of chat rooms I have joined on my dashboard. (unsure
 - As a user, I want to see the current trending vibes or tracks.
 - As a user, I want to view upcoming music events related to my vibe near me.
 
@@ -44,6 +41,7 @@ Users can easily join and leave any chatroom on the website. Users can report if
 - As a user, I want to be able to search for a particular chatroom.
 - As a user, I want a way to report someone who is not following community guidelines or rules.
 - As a user, I would love to listen to songs together with everyone in the chatroom.
+- As a user, I want to view a list of chat rooms I have joined on my dashboard.
 
 ### Match with other user - User
 Users can pair with users on the platform. Each user signed up using their Spotify account and can search and send friend requests to other users using their Spotify username. Users can easily remove someone from their paired user list. Users can view the profile and vibe of other users.
