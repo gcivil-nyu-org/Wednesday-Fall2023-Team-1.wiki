@@ -50,3 +50,5 @@ Users can pair with users on the platform. Each user signed up using their Spoti
 - As a user, I want to view the profile of the user I am paired with.
 - As a user, I want to be able to private message other users.
 - As a user, I want to easily remove someone from my paired user list.
+- As a user, I want to access paired users' music. 
+- As a user, I want to see the comparison of my vibe dashboard with the paired users. 
