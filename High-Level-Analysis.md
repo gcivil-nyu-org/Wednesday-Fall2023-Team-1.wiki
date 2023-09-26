@@ -2,6 +2,9 @@ Reference: https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/w
 
 # High-Level Context Diagram
 
+![high level diagram](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-1/assets/34408790/fe9d72ab-483d-4bf9-9145-97b1c8540a00)
+
+
 # User Personas
 
 ## User
