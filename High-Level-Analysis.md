@@ -48,10 +48,10 @@ Users can easily join and leave any chatroom on the website. Users can report if
 
 ### Match with other user - User
 Users can pair with users on the platform. Each user signed up using their Spotify account and can search and send friend requests to other users using their Spotify username. Users can easily remove someone from their paired user list. Users can view the profile and vibe of other users.
-- As a user, I want to be able to match with other users based on my vibe and location.
-- As a user, I want to be able to search for a particular user on the platform.
-- As a user, I want to view the profile of the user I am paired with.
-- As a user, I want to be able to private message other users.
-- As a user, I want to easily remove someone from my paired user list.
-- As a user, I want to access paired users' music. 
-- As a user, I want to see the comparison of my vibe dashboard with the paired users. 
+- As a user, I want to be able to match with other users based on my vibe and location so that I can chat, connect and interact with them.
+- As a user, I want to be able to search for a particular user on the platform so that I can interact with users I already known.
+- As a user, I want to view the profile of the user I am paired with so I can now if this is an user I would like to interact to.
+- As a user, I want to be able to private message other users so I can chat and connect with them.
+- As a user, I want to easily remove someone from my paired user list so that I can have a choice over who can connect with me.
+- As a user, I want to access paired users' music so that I can explore their music taste. 
+- As a user, I want to see the comparison of my vibe dashboard with the paired users so that I can see how similar we are. 
