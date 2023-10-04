@@ -1,7 +1,7 @@
 Reference: https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/wiki/High-Level-Design
 
 # Login
-<img width="730" alt="Screenshot 2023-10-04 at 2 03 59 PM" src="https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-1/assets/66311597/c0f9f9cc-d5f6-4867-863e-7a3c7cd0baca">
+![Login Sequence Diagram](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-1/assets/66311597/c0f9f9cc-d5f6-4867-863e-7a3c7cd0baca)
 
 # View Dashboard
 <img width="688" alt="Screenshot 2023-10-04 at 2 05 12 PM" src="https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-1/assets/66311597/aaa2df13-b60f-4056-921b-1905f061ed90">
