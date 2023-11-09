@@ -20,6 +20,7 @@
 <img width="980" alt="travis_edit_image" src="https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-1/assets/75322972/18977f42-59d0-4f78-a04d-4355d0ed4f43">
 
 
-Travis should automatically build and deploy the application at the specified AWS EB environment.
+Notes:
+ - If you use a forked repo, make a pull request to activate travis CI. If working on a different branch within the repo, committing the changes will be sufficient for travis to start building.
 
 
