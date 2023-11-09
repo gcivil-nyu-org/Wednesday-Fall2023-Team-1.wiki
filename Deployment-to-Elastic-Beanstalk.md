@@ -21,6 +21,6 @@
 
 
 Notes:
- - If you use a forked repo, make a pull request to activate travis CI. If working on a different branch within the repo, committing the changes will be sufficient for travis to start building.
+ - If you use a forked repo, make a pull request to activate Travis CI. If working on a different branch within the repo, committing the changes will be sufficient for Travis to start building.
 
 
